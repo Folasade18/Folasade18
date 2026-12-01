@@ -1,21 +1,42 @@
-I’m Folasade Ayeni and I am a budding data analyst with a passion for working with data and deriving insights to drive decision-making.
-I specialize in exploratory data analysis, data visualization, and statistical analysis.
+# Hi, I'm Folasade Ayeni 
 
-## 🔧Skills
+### Customer Experience | Business Operations | Workflow Automation
 
-- Proficient in Microsoft Excel for data manipulation and analysis
-- Skilled in PowerBI for data visualization and reporting
-- Experienced in using Google Query for data extraction and transformation
+I'm a Customer Experience and Operations professional with over 3 years of experience supporting customers, coordinating business processes, and improving service delivery across banking and logistics environments.
 
-## 📊 Projects
+I'm particularly interested in using technology, data, and workflow automation to simplify business processes, improve operational efficiency, and create better customer experiences.
 
--I am currently working on personal projects to showcase my skills in data analysis. Stay tuned for updates on my GitHub repository!
+### What I Bring
 
-## 📫Contact Me
-Feel free to reach out to me via email at folayeni18@gmail.com for any collaboration opportunities or to connect with me on [LinkedIn](https://www.linkedin.com/in/folasade-ayeni-b622a3313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+- Customer Experience & Customer Support
+- Business Operations & Process Coordination
+- Workflow Automation with Microsoft Power Automate
+- Microsoft Forms, Outlook & Excel
+- Data Analysis & Reporting
+- Complaint Management & Service Recovery
+- Process Documentation & Improvement
 
-Let's dive into the world of data together and uncover valuable insights!
-<!---
-Folasade18/Folasade18 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Featured Projects
+
+*Portfolio projects are being developed and documented.*
+
+- Indemnity Reversal Request Workflow Automation – Microsoft Power Automate
+- Customer Relationship Management & Interaction Tracker
+- Customer Complaint Management & Escalation System
+- Customer Support Operations Dashboard
+
+### Tools & Technologies
+
+Microsoft Power Automate | Microsoft Forms | Microsoft Excel | Microsoft Outlook | Power BI | Google Sheets
+
+### Currently Exploring
+
+- Business Process Automation
+- Customer Experience Analytics
+- CRM Systems
+- AI-assisted Customer Support
+- Operational Process Improvement
+
+I'm always interested in learning, solving problems, and finding better ways to make business processes work.
+
+📩 Feel free to connect with me!
